@@ -62,3 +62,8 @@
 // #include "..\Sys\Log.h"
 // #include "..\IPC\SMCHdr.h"
 // #include "..\IPC\SMSvr.h"
+#include<vld.h>
+// stdafx.h — applies to ALL files automatically
+#define _CRTDBG_MAP_ALLOC
+#include <stdlib.h>
+#include <crtdbg.h>

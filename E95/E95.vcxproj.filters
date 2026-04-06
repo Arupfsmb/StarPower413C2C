@@ -1058,6 +1058,7 @@
     <ClInclude Include="..\LC\LightCurtainBase.h" />
     <ClInclude Include="..\LC\FSMLightCurtain.h" />
     <ClInclude Include="..\LC\LCMgr.h" />
+    <ClInclude Include="vld.h" />
   </ItemGroup>
   <ItemGroup>
     <Library Include="siusb.lib" />

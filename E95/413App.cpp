@@ -34,10 +34,27 @@ C413App* p413App = NULL;
 C413App::C413App() {
 	bUIEnabled = FALSE;
 	bUIBlocked = FALSE;
+	InitInstance();//04012026/Test
 }
 
-C413App::~C413App() {}
+C413App::~C413App() {
+	//[[31032026/Arup
 
+	if (pPSwitch) {
+		delete pPSwitch;
+		pPSwitch = nullptr;
+	}
+	//]]
+}
+//[[04012026/Test
+BOOL C413App::InitInstance() {
+	_CrtSetDbgFlag(_CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF);
+
+	// VLD already handles the rest automatically
+	// Just run the app and use every feature
+	return TRUE;
+}
+//]]
 // [5/27/2020 Zhiming]
 BOOL C413App::IsDoorInterlockTriggered() {
 	if (!pMtr) return FALSE;

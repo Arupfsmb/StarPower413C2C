@@ -94,7 +94,7 @@ public:
 
 	C413App();
 	virtual ~C413App();
-
+	BOOL InitInstance();
 	BOOL StartMotionSystem(CListBox* pMessage);
 	BOOL StartProbeSwitchingSystem(CListBox* pMessage); //02082024/MORSALIN
 	void StopMotionSystem(void);

@@ -48,7 +48,7 @@
     <LinkIncremental>false</LinkIncremental>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-    <OutDir>..\..\E95</OutDir>
+    <OutDir>C:\E95</OutDir>
     <IntDir>$(OutDir)Debug\</IntDir>
     <LinkIncremental>true</LinkIncremental>
     <TargetName>$(ProjectName)</TargetName>
@@ -138,7 +138,7 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <SubSystem>Windows</SubSystem>
       <IgnoreSpecificDefaultLibraries>LIBCMT.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
-      <OutputFile>D:\Thickness_A2Z\StarPower413C2C\E95\E95.exe</OutputFile>
+      <OutputFile>C:\E95\E95.exe</OutputFile>
       <AdditionalLibraryDirectories>.\;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>fLC.lib;Ws2_32.lib;opengl32.lib;glu32.lib;glaux.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
@@ -1191,6 +1191,7 @@
     <ClInclude Include="ViewFileDlg.h" />
     <ClInclude Include="..\128\CAS\WaferInfo.h" />
     <ClInclude Include="..\128\CAS\WaferInfoMgr.h" />
+    <ClInclude Include="vld.h" />
     <ClInclude Include="WaferMap.h" />
     <ClInclude Include="WaferMapDlg.h" />
     <ClInclude Include="WaferMapSetting.h" />

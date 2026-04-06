@@ -1,4 +1,4 @@
-// E95.cpp : Defines the class behaviors for the application.
+﻿// E95.cpp : Defines the class behaviors for the application.
 //
 
 #include "stdafx.h"
@@ -33,6 +33,17 @@ CE95App theApp;
 
 // CE95App initialization
 BOOL CE95App::InitInstance() {
+//#ifdef _DEBUG
+//#include <crtdbg.h>
+//#endif
+//	//_CrtSetDbgFlag(_CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF);
+//#ifdef _DEBUG
+//	
+//    _CrtSetBreakAlloc(46731);  // ← earliest block
+//	
+//
+//#endif
+
 	CInstanceChecker instanceChecker;
 	if (instanceChecker.PreviousInstanceRunning()) {
 		instanceChecker.ActivatePreviousInstance();
@@ -173,6 +184,7 @@ BOOL CE95App::SocketStartUp() {
 
 int CE95App::ExitInstance() {
 	// 	WSACleanup( );
+	_CrtDumpMemoryLeaks();
 	return CWinApp::ExitInstance();
 }
 

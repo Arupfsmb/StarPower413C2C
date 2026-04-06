@@ -413,10 +413,22 @@ void CSetupProp14Dlg::plotIntensity(CChartWnd* pProfile) {
 				}
 				else {
 					pProfile->Set(pDspBuf, len);
+					//[[04012026
+					delete[] pDspBuf2;
+					pDspBuf2 = nullptr;
+					//]]
+
 					pProfile->Invalidate();
 				}
 				//
 			}
+			//[[04012026
+			delete[] pBuf;
+			pBuf = nullptr;
+
+			delete[] pBuf2;
+			pBuf2 = nullptr;
+			//]]
 			Sleep(150);
 
 		}

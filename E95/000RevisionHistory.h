@@ -34,7 +34,8 @@
 //20241206_5/SCOTT Edit Latch Fail(Open Fail)
 //20241207_1/SCOTT LATCH IN MANUAL MODE
 //20241207_2/SCOTT 
-
+//31032026/Arup/Remove memory leak
+//04012026/Arup/Solve local memory leak
 NOTE:
 ===================================================
 Echo					: IDD_SETUPPROP3

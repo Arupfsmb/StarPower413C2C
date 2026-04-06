@@ -7,7 +7,7 @@
 #endif
 
 #include "resource.h"       // main symbols
-
+#include "..\SRC\sinstance.h"
 // CE95App:
 // See E95.cpp for the implementation of this class
 //
@@ -45,6 +45,7 @@ public:
 
 	// Overrides
 public:
+	CInstanceChecker instanceChecker;
 	virtual BOOL InitInstance();
 	virtual int ExitInstance();
 
